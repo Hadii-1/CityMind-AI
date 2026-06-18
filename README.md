@@ -214,26 +214,4 @@ python main.py
 
 ---
 
-# Future Improvements
 
-Possible future enhancements include:
-
-* Traffic simulation
-* Multiple ambulances operating simultaneously
-* Advanced machine learning models
-* Real-time weather system
-* Database integration
-* Multiplayer coordination
-* Reinforcement learning for routing optimization
-
----
-
-# Authors
-
-Developed as an Artificial Intelligence / Smart City Simulation Project using Python and Pygame.
-
----
-
-# License
-
-This project is for educational and academic purposes.
